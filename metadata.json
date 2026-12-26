@@ -1,6 +1,0 @@
-{
-  "name": "AirCanvas",
-  "description": "Paint and write in mid-air with your webcam using real-time hand gesture tracking. Point one finger to select tools and colors, raise two fingers to draw, or make a fist to erase.",
-  "requestFramePermissions": ["camera"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
