@@ -1,1 +1,0 @@
-AirNova is a local, offline hand gesture drawing app built with Python, OpenCV, MediaPipe, and NumPy. Point with one finger to pick colors, tools, and brush size, draw and place shapes with two fingers, erase with a fist, and move freely with an open palm.
